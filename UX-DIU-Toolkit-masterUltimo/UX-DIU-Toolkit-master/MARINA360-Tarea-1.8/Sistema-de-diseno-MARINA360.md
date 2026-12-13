@@ -4,7 +4,7 @@
   <img src="./logo-marina360.png" alt="Logotipo de MARINA360" width="420">
 </p>
 
-**Proyecto final de DAW · Tarea 1.8**
+**Tarea 1.8**
 
 MARINA360 reúne los servicios de un puerto deportivo. Un visitante puede consultar dónde aparcar, buscar un restaurante o reservar una embarcación. La interfaz debe permitirle distinguir de un vistazo qué servicio está consultando, para qué fecha y si su reserva está confirmada.
 
